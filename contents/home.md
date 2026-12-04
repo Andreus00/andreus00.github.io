@@ -14,7 +14,7 @@ PhD student at the University of Tübingen, Germany, in the Real Virtual Humans 
 Member of the IMPRS-IS program, 9th edition.
 
 My interest lies in the intersection between Computer Vision and Computer Graphics, with a focus on Virtual Humans and Geometric Deep Learning.
-I'm currently focussing on 3D Avatar Reconstruction, Animation and Generation.
+I'm currently focusing on 3D Avatar Reconstruction, Animation and Generation.
 
 ### Email
 andrea.sanchietti@uni-tuebingen.de
