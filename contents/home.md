@@ -10,18 +10,19 @@
   <img src="https://static.licdn.com/aero-v1/sc/h/akt4ae504epesldzj74dzred8" width='4%' alt="LinkedIn">
 </a>
 
-Researcher at the University of Tübingen, Germany, in the Real Virtual Humans group, supervised by Professor Gerard Pons-Moll.
+PhD student at the University of Tübingen, Germany, in the Real Virtual Humans group, supervised by Professor Gerard Pons-Moll.
 Member of the IMPRS-IS program, 9th edition.
 
 My interest lies in the intersection between Computer Vision and Computer Graphics, with a focus on Virtual Humans and Geometric Deep Learning.
-I'm currently focussing on Garment Representation, Generation and Reconstruction.
+I'm currently focussing on 3D Avatar Reconstruction, Animation and Generation.
 
 ### Email
 andrea.sanchietti@uni-tuebingen.de
 
 ### Education
-MS., Computer Science, University of Rome a Sapienza. With Honors.</br>
-BS., Computer Science, University of Rome a Sapienza. With Honors.
+PhD, Computer Science, University of Tübingen. 2025 - present.</br>
+MS., Computer Science, University of Rome La Sapienza. With Honors.</br>
+BS., Computer Science, University of Rome La Sapienza. With Honors.
 
 ### Research Interests
 Computer Vision, Computer Graphics, Geometric Deep Learning, Virtual Humans.
